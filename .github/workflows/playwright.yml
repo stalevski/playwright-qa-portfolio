@@ -54,8 +54,12 @@ jobs:
     # has no browser download and no apt-get to stall. The 2026-11-23 required-run
     # failure was exactly that: "Install Playwright browsers" hit its bound and
     # the tests were skipped, so a green/red signal about the code never existed.
+    #
+    # INVARIANT: this tag must equal the @playwright/test version in
+    # package-lock.json. A mismatch means Playwright looks for browser builds the
+    # image does not contain and every test dies at launch.
     container:
-      image: mcr.microsoft.com/playwright:v1.65.0-noble
+      image: mcr.microsoft.com/playwright:v1.65.1-noble
     env:
       PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
     steps:
