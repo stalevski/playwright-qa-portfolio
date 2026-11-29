@@ -62,6 +62,11 @@ jobs:
       image: mcr.microsoft.com/playwright:v1.65.1-noble
     env:
       PLAYWRIGHT_BROWSERS_PATH: /ms-playwright
+      # Firefox refuses to start when $HOME is not owned by the current user, and
+      # setup-node re-homes the job to /github/home while the container runs as
+      # root. Chromium tolerates that, Firefox does not - the symptom is every
+      # Firefox test failing in ~2ms with "Failed to launch the browser process".
+      HOME: /root
     steps:
       - uses: actions/checkout@v7
 
