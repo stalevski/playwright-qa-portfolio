@@ -49,7 +49,7 @@
     "lowdb": "^7.0.1"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.1",
     "@types/express": "^5.0.6",
@@ -57,13 +57,13 @@
     "ajv": "^8.20.0",
     "dotenv": "^18.0.10",
     "eslint": "^10.14.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-playwright": "^2.12.2",
     "globals": "^17.14.0",
-    "marked": "^18.2.1",
+    "marked": "^18.3.0",
     "prettier": "^3.10.1",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.74.0"
   }
 }
