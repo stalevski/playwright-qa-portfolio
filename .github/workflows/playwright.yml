@@ -278,7 +278,7 @@ jobs:
 
       - name: Download the reports
         if: steps.reports.outputs.found == 'true'
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           # HTML reports only. Downloading every artifact used to drag
           # `test-results/` (full traces, screenshots and videos of failures) and
