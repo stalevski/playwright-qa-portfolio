@@ -5,9 +5,7 @@ description: Use when a Playwright test fails and you need the smallest safe fix
 
 # Test Healer
 
-Diagnose a failing Playwright test and land a reviewable, minimal fix. Full
-method and prompt template:
-[docs/workflows/ai-test-healer.md](../../../docs/workflows/ai-test-healer.md).
+Diagnose a failing Playwright test and land a reviewable, minimal fix.
 
 ## Read first
 

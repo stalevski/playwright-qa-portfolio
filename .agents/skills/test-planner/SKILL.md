@@ -6,14 +6,13 @@ description: Use when turning a requirement, bug, or endpoint list into a test p
 # Test Planner
 
 Turn a requirement, bug report, endpoint list, or user flow into a concrete
-Playwright test plan **before** any code is written. Full method, worked example
-and prompt template: [docs/workflows/ai-test-planner.md](../../../docs/workflows/ai-test-planner.md).
+Playwright test plan **before** any code is written.
 
 ## Read first
 
 - [AGENTS.md](../../../AGENTS.md) - repo map, conventions, and the
   "Validation before declaring done" checklist.
-- [TEST_AUTOMATION_STANDARDS.md](../../../TEST_AUTOMATION_STANDARDS.md) -
+- The repo's `TEST_AUTOMATION_STANDARDS.md` (catalog: `kit/templates/node-playwright/`) -
   engineering rules (page objects, clients, locators, test data).
 
 ## Inputs

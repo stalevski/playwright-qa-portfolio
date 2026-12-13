@@ -6,13 +6,12 @@ description: Use when comparing existing Playwright coverage against required sc
 # Coverage Assistant
 
 Compare the framework against the coverage it is supposed to have, and propose
-the smallest useful additions. Full method and prompt template:
-[docs/workflows/ai-coverage-assistant.md](../../../docs/workflows/ai-coverage-assistant.md).
+the smallest useful additions.
 
 ## Read first
 
 - [AGENTS.md](../../../AGENTS.md) - architecture map and conventions.
-- [TEST_AUTOMATION_STANDARDS.md](../../../TEST_AUTOMATION_STANDARDS.md).
+- The repo's `TEST_AUTOMATION_STANDARDS.md` (catalog: `kit/templates/node-playwright/`).
 
 ## Steps
 
