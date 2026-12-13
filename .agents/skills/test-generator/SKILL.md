@@ -6,14 +6,12 @@ description: Use when writing Playwright specs and framework code from an approv
 # Test Generator
 
 Write production-quality Playwright code that matches this repository's
-conventions. Use it after a plan exists (see the `test-planner` skill). Full
-method and prompt template:
-[docs/workflows/ai-test-generator.md](../../../docs/workflows/ai-test-generator.md).
+conventions. Use it after a plan exists (see the `test-planner` skill).
 
 ## Read first
 
 - [AGENTS.md](../../../AGENTS.md) - repo map and conventions.
-- [TEST_AUTOMATION_STANDARDS.md](../../../TEST_AUTOMATION_STANDARDS.md) - the
+- The repo's `TEST_AUTOMATION_STANDARDS.md` (catalog: `kit/templates/node-playwright/`) - the
   rules the generated code is reviewed against.
 
 ## Steps
