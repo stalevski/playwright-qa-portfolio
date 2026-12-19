@@ -1,6 +1,38 @@
 {
   "pets": [
     {
+      "id": 95959,
+      "name": "Teddy 816",
+      "category": "Dogs",
+      "status": "available",
+      "price": 1306.78,
+      "notes": "Calm personality and good with other pets for audit verification",
+      "createdAt": "2026-12-19T13:42:21.041Z",
+      "updatedAt": "2026-12-19T13:42:21.041Z"
+    },
+    {
+      "id": 95476,
+      "name": "Nala 96 Updated",
+      "category": "Cats",
+      "status": "sold",
+      "price": 1880.17,
+      "notes": "Vaccinated and ready for adoption for audit verification",
+      "createdAt": "2026-12-19T13:42:20.175Z",
+      "updatedAt": "2026-12-19T13:42:20.399Z",
+      "photoUrls": [],
+      "tags": []
+    },
+    {
+      "id": 90605,
+      "name": "Cooper 280",
+      "category": "Dogs",
+      "status": "available",
+      "price": 1320.83,
+      "notes": "Energetic temperament with basic obedience training for audit verification",
+      "createdAt": "2026-12-19T13:42:19.577Z",
+      "updatedAt": "2026-12-19T13:42:19.577Z"
+    },
+    {
       "id": 1001,
       "name": "Golden Retriever",
       "category": "Dogs",
@@ -14,8 +46,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-03-30T02:53:45.192Z",
-      "updatedAt": "2026-03-30T02:53:45.192Z"
+      "createdAt": "2026-11-21T13:42:16.380Z",
+      "updatedAt": "2026-11-21T13:42:16.380Z"
     },
     {
       "id": 1004,
@@ -35,8 +67,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-06T02:53:45.192Z",
-      "updatedAt": "2026-04-06T02:53:45.192Z"
+      "createdAt": "2026-11-28T13:42:16.380Z",
+      "updatedAt": "2026-11-28T13:42:16.380Z"
     },
     {
       "id": 1005,
@@ -56,8 +88,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-13T02:53:45.192Z",
-      "updatedAt": "2026-04-13T02:53:45.192Z"
+      "createdAt": "2026-12-05T13:42:16.380Z",
+      "updatedAt": "2026-12-05T13:42:16.380Z"
     },
     {
       "id": 1006,
@@ -77,8 +109,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-17T02:53:45.192Z",
-      "updatedAt": "2026-04-25T02:53:45.192Z"
+      "createdAt": "2026-12-09T13:42:16.380Z",
+      "updatedAt": "2026-12-17T13:42:16.380Z"
     },
     {
       "id": 1002,
@@ -94,8 +126,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-02T02:53:45.192Z",
-      "updatedAt": "2026-04-02T02:53:45.192Z"
+      "createdAt": "2026-11-24T13:42:16.380Z",
+      "updatedAt": "2026-11-24T13:42:16.380Z"
     },
     {
       "id": 1007,
@@ -115,8 +147,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-09T02:53:45.192Z",
-      "updatedAt": "2026-04-09T02:53:45.192Z"
+      "createdAt": "2026-12-01T13:42:16.380Z",
+      "updatedAt": "2026-12-01T13:42:16.380Z"
     },
     {
       "id": 1008,
@@ -136,8 +168,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-20T02:53:45.192Z",
-      "updatedAt": "2026-04-20T02:53:45.192Z"
+      "createdAt": "2026-12-12T13:42:16.380Z",
+      "updatedAt": "2026-12-12T13:42:16.380Z"
     },
     {
       "id": 1009,
@@ -157,8 +189,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-03-23T02:53:45.192Z",
-      "updatedAt": "2026-04-22T02:53:45.192Z"
+      "createdAt": "2026-11-14T13:42:16.380Z",
+      "updatedAt": "2026-12-14T13:42:16.380Z"
     },
     {
       "id": 1003,
@@ -174,8 +206,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-03-18T02:53:45.192Z",
-      "updatedAt": "2026-04-19T02:53:45.192Z"
+      "createdAt": "2026-11-09T13:42:16.380Z",
+      "updatedAt": "2026-12-11T13:42:16.380Z"
     },
     {
       "id": 1010,
@@ -195,8 +227,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-15T02:53:45.192Z",
-      "updatedAt": "2026-04-15T02:53:45.192Z"
+      "createdAt": "2026-12-07T13:42:16.380Z",
+      "updatedAt": "2026-12-07T13:42:16.380Z"
     },
     {
       "id": 1011,
@@ -216,8 +248,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-21T02:53:45.192Z",
-      "updatedAt": "2026-04-21T02:53:45.192Z"
+      "createdAt": "2026-12-13T13:42:16.380Z",
+      "updatedAt": "2026-12-13T13:42:16.380Z"
     },
     {
       "id": 1012,
@@ -233,8 +265,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-23T02:53:45.192Z",
-      "updatedAt": "2026-04-23T02:53:45.192Z"
+      "createdAt": "2026-12-15T13:42:16.380Z",
+      "updatedAt": "2026-12-15T13:42:16.380Z"
     },
     {
       "id": 1013,
@@ -254,8 +286,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-24T02:53:45.192Z",
-      "updatedAt": "2026-04-24T02:53:45.192Z"
+      "createdAt": "2026-12-16T13:42:16.380Z",
+      "updatedAt": "2026-12-16T13:42:16.380Z"
     },
     {
       "id": 1014,
@@ -275,8 +307,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-07T02:53:45.192Z",
-      "updatedAt": "2026-04-07T02:53:45.192Z"
+      "createdAt": "2026-11-29T13:42:16.380Z",
+      "updatedAt": "2026-11-29T13:42:16.380Z"
     },
     {
       "id": 1015,
@@ -296,8 +328,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-16T02:53:45.192Z",
-      "updatedAt": "2026-04-26T02:53:45.192Z"
+      "createdAt": "2026-12-08T13:42:16.380Z",
+      "updatedAt": "2026-12-18T13:42:16.380Z"
     },
     {
       "id": 1016,
@@ -317,8 +349,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-18T02:53:45.192Z",
-      "updatedAt": "2026-04-18T02:53:45.192Z"
+      "createdAt": "2026-12-10T13:42:16.380Z",
+      "updatedAt": "2026-12-10T13:42:16.380Z"
     },
     {
       "id": 1017,
@@ -338,8 +370,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-22T02:53:45.192Z",
-      "updatedAt": "2026-04-22T02:53:45.192Z"
+      "createdAt": "2026-12-14T13:42:16.380Z",
+      "updatedAt": "2026-12-14T13:42:16.380Z"
     },
     {
       "id": 1018,
@@ -359,8 +391,8 @@
         }
       ],
       "photoUrls": [],
-      "createdAt": "2026-04-12T02:53:45.192Z",
-      "updatedAt": "2026-04-24T02:53:45.192Z"
+      "createdAt": "2026-12-04T13:42:16.380Z",
+      "updatedAt": "2026-12-16T13:42:16.380Z"
     }
   ],
   "users": [
@@ -374,7 +406,7 @@
       "password": "Password123!",
       "phone": "1002003000",
       "userStatus": 1,
-      "createdAt": "2026-02-26T02:53:45.192Z"
+      "createdAt": "2026-10-20T13:42:16.380Z"
     },
     {
       "id": 2002,
@@ -386,79 +418,79 @@
       "password": "Password123!",
       "phone": "1234567890",
       "userStatus": 1,
-      "createdAt": "2026-03-13T02:53:45.192Z"
+      "createdAt": "2026-11-04T13:42:16.380Z"
     },
     {
       "id": 2003,
-      "username": "emma.chen",
-      "firstName": "Emma",
-      "lastName": "Chen",
-      "email": "emma.chen@localpetstore.test",
+      "username": "lydia.whiterun",
+      "firstName": "Lydia",
+      "lastName": "Whiterun",
+      "email": "lydia.whiterun@localpetstore.test",
       "role": "customer",
       "password": "Password123!",
       "phone": "1230011111",
       "userStatus": 1,
-      "createdAt": "2026-03-28T02:53:45.192Z"
+      "createdAt": "2026-11-19T13:42:16.380Z"
     },
     {
       "id": 2004,
-      "username": "daniel.park",
-      "firstName": "Daniel",
-      "lastName": "Park",
-      "email": "daniel.park@localpetstore.test",
+      "username": "aela.huntress",
+      "firstName": "Aela",
+      "lastName": "Huntress",
+      "email": "aela.huntress@localpetstore.test",
       "role": "customer",
       "password": "Password123!",
       "phone": "1230022222",
       "userStatus": 1,
-      "createdAt": "2026-04-05T02:53:45.192Z"
+      "createdAt": "2026-11-27T13:42:16.380Z"
     },
     {
       "id": 2005,
-      "username": "sara.kim",
-      "firstName": "Sara",
-      "lastName": "Kim",
-      "email": "sara.kim@localpetstore.test",
+      "username": "serana.volkihar",
+      "firstName": "Serana",
+      "lastName": "Volkihar",
+      "email": "serana.volkihar@localpetstore.test",
       "role": "customer",
       "password": "Password123!",
       "phone": "1230033333",
       "userStatus": 1,
-      "createdAt": "2026-04-13T02:53:45.192Z"
+      "createdAt": "2026-12-05T13:42:16.380Z"
     },
     {
       "id": 2006,
-      "username": "carlos.ruiz",
-      "firstName": "Carlos",
-      "lastName": "Ruiz",
-      "email": "carlos.ruiz@localpetstore.test",
+      "username": "mjoll.lioness",
+      "firstName": "Mjoll",
+      "lastName": "Lioness",
+      "email": "mjoll.lioness@localpetstore.test",
       "role": "customer",
       "password": "Password123!",
       "phone": "1230044444",
       "userStatus": 1,
-      "createdAt": "2026-04-19T02:53:45.192Z"
+      "createdAt": "2026-12-11T13:42:16.380Z"
     },
     {
       "id": 2007,
-      "username": "lopez.vet",
-      "firstName": "Maria",
-      "lastName": "Lopez",
-      "email": "lopez.vet@localpetstore.test",
+      "username": "brelyna.maryon",
+      "firstName": "Brelyna",
+      "lastName": "Maryon",
+      "email": "brelyna.maryon@localpetstore.test",
       "role": "staff",
       "password": "Password123!",
       "phone": "1004005000",
       "userStatus": 1,
-      "createdAt": "2026-03-08T02:53:45.192Z"
+      "createdAt": "2026-10-30T13:42:16.380Z"
     },
     {
       "id": 2008,
-      "username": "taylor.sales",
-      "firstName": "Jordan",
-      "lastName": "Taylor",
-      "email": "taylor.sales@localpetstore.test",
+      "username": "ysolda.whiterun",
+      "firstName": "Ysolda",
+      "lastName": "Whiterun",
+      "email": "ysolda.whiterun@localpetstore.test",
       "role": "staff",
       "password": "Password123!",
       "phone": "1006007000",
       "userStatus": 1,
-      "createdAt": "2026-03-18T02:53:45.192Z"
+      "createdAt": "2026-11-09T13:42:16.380Z"
     }
   ],
   "employees": [
@@ -470,8 +502,8 @@
       "title": "Store Administrator",
       "location": "HQ",
       "status": "active",
-      "hireDate": "2025-04-27T02:53:45.192Z",
-      "createdAt": "2025-04-27T02:53:45.192Z"
+      "hireDate": "2025-12-19T13:42:16.380Z",
+      "createdAt": "2025-12-19T13:42:16.380Z"
     },
     {
       "id": 4002,
@@ -481,8 +513,8 @@
       "title": "Veterinarian",
       "location": "Clinic",
       "status": "active",
-      "hireDate": "2025-10-29T02:53:45.192Z",
-      "createdAt": "2025-10-29T02:53:45.192Z"
+      "hireDate": "2026-06-22T13:42:16.380Z",
+      "createdAt": "2026-06-22T13:42:16.380Z"
     },
     {
       "id": 4003,
@@ -492,8 +524,8 @@
       "title": "Sales Associate",
       "location": "Store Floor",
       "status": "active",
-      "hireDate": "2025-12-28T02:53:45.192Z",
-      "createdAt": "2025-12-28T02:53:45.192Z"
+      "hireDate": "2026-08-21T13:42:16.380Z",
+      "createdAt": "2026-08-21T13:42:16.380Z"
     }
   ],
   "customers": [
@@ -505,7 +537,7 @@
       "loyaltyTier": "silver",
       "status": "active",
       "lifetimeValue": 900,
-      "createdAt": "2026-03-13T02:53:45.192Z"
+      "createdAt": "2026-11-04T13:42:16.380Z"
     },
     {
       "id": 5002,
@@ -515,7 +547,7 @@
       "loyaltyTier": "gold",
       "status": "active",
       "lifetimeValue": 3500,
-      "createdAt": "2026-03-28T02:53:45.192Z"
+      "createdAt": "2026-11-19T13:42:16.380Z"
     },
     {
       "id": 5003,
@@ -525,7 +557,7 @@
       "loyaltyTier": "bronze",
       "status": "active",
       "lifetimeValue": 50,
-      "createdAt": "2026-04-05T02:53:45.192Z"
+      "createdAt": "2026-11-27T13:42:16.380Z"
     },
     {
       "id": 5004,
@@ -535,7 +567,7 @@
       "loyaltyTier": "platinum",
       "status": "active",
       "lifetimeValue": 8200,
-      "createdAt": "2026-04-13T02:53:45.192Z"
+      "createdAt": "2026-12-05T13:42:16.380Z"
     },
     {
       "id": 5005,
@@ -545,10 +577,30 @@
       "loyaltyTier": "silver",
       "status": "prospect",
       "lifetimeValue": 0,
-      "createdAt": "2026-04-19T02:53:45.192Z"
+      "createdAt": "2026-12-11T13:42:16.380Z"
     }
   ],
   "orders": [
+    {
+      "id": 3014,
+      "petId": 1010,
+      "userId": 2002,
+      "quantity": 1,
+      "status": "placed",
+      "totalAmount": 2200,
+      "createdAt": "2026-12-19T13:43:10.108Z",
+      "updatedAt": "2026-12-19T13:43:10.108Z"
+    },
+    {
+      "id": 3013,
+      "petId": 1010,
+      "userId": 2002,
+      "quantity": 1,
+      "status": "placed",
+      "totalAmount": 2200,
+      "createdAt": "2026-12-19T13:43:08.697Z",
+      "updatedAt": "2026-12-19T13:43:08.697Z"
+    },
     {
       "id": 3001,
       "petId": 1002,
@@ -556,8 +608,8 @@
       "quantity": 1,
       "status": "placed",
       "totalAmount": 900,
-      "createdAt": "2026-04-25T02:53:45.192Z",
-      "updatedAt": "2026-04-25T02:53:45.192Z"
+      "createdAt": "2026-12-17T13:42:16.380Z",
+      "updatedAt": "2026-12-17T13:42:16.380Z"
     },
     {
       "id": 3002,
@@ -566,8 +618,8 @@
       "quantity": 1,
       "status": "completed",
       "totalAmount": 300,
-      "createdAt": "2026-03-18T02:53:45.192Z",
-      "updatedAt": "2026-04-19T02:53:45.192Z"
+      "createdAt": "2026-11-09T13:42:16.380Z",
+      "updatedAt": "2026-12-11T13:42:16.380Z"
     },
     {
       "id": 3003,
@@ -576,8 +628,8 @@
       "quantity": 1,
       "status": "completed",
       "totalAmount": 1300,
-      "createdAt": "2026-03-23T02:53:45.192Z",
-      "updatedAt": "2026-04-22T02:53:45.192Z"
+      "createdAt": "2026-11-14T13:42:16.380Z",
+      "updatedAt": "2026-12-14T13:42:16.380Z"
     },
     {
       "id": 3004,
@@ -586,8 +638,8 @@
       "quantity": 1,
       "status": "completed",
       "totalAmount": 50,
-      "createdAt": "2026-04-12T02:53:45.192Z",
-      "updatedAt": "2026-04-24T02:53:45.192Z"
+      "createdAt": "2026-12-04T13:42:16.380Z",
+      "updatedAt": "2026-12-16T13:42:16.380Z"
     },
     {
       "id": 3005,
@@ -596,8 +648,8 @@
       "quantity": 1,
       "status": "approved",
       "totalAmount": 1100,
-      "createdAt": "2026-04-17T02:53:45.192Z",
-      "updatedAt": "2026-04-25T02:53:45.192Z"
+      "createdAt": "2026-12-09T13:42:16.380Z",
+      "updatedAt": "2026-12-17T13:42:16.380Z"
     },
     {
       "id": 3006,
@@ -606,8 +658,8 @@
       "quantity": 1,
       "status": "placed",
       "totalAmount": 180,
-      "createdAt": "2026-04-16T02:53:45.192Z",
-      "updatedAt": "2026-04-26T02:53:45.192Z"
+      "createdAt": "2026-12-08T13:42:16.380Z",
+      "updatedAt": "2026-12-18T13:42:16.380Z"
     },
     {
       "id": 3007,
@@ -616,8 +668,8 @@
       "quantity": 1,
       "status": "placed",
       "totalAmount": 2800,
-      "createdAt": "2026-04-26T08:53:45.192Z",
-      "updatedAt": "2026-04-26T08:53:45.192Z"
+      "createdAt": "2026-12-18T19:42:16.380Z",
+      "updatedAt": "2026-12-18T19:42:16.380Z"
     },
     {
       "id": 3008,
@@ -626,8 +678,8 @@
       "quantity": 1,
       "status": "approved",
       "totalAmount": 2200,
-      "createdAt": "2026-04-21T02:53:45.192Z",
-      "updatedAt": "2026-04-26T06:53:45.192Z"
+      "createdAt": "2026-12-13T13:42:16.380Z",
+      "updatedAt": "2026-12-18T17:42:16.380Z"
     },
     {
       "id": 3009,
@@ -636,8 +688,8 @@
       "quantity": 1,
       "status": "cancelled",
       "totalAmount": 400,
-      "createdAt": "2026-04-20T02:53:45.192Z",
-      "updatedAt": "2026-04-23T02:53:45.192Z"
+      "createdAt": "2026-12-12T13:42:16.380Z",
+      "updatedAt": "2026-12-15T13:42:16.380Z"
     },
     {
       "id": 3010,
@@ -646,8 +698,8 @@
       "quantity": 1,
       "status": "placed",
       "totalAmount": 250,
-      "createdAt": "2026-04-26T20:53:45.192Z",
-      "updatedAt": "2026-04-26T20:53:45.192Z"
+      "createdAt": "2026-12-19T07:42:16.380Z",
+      "updatedAt": "2026-12-19T07:42:16.380Z"
     },
     {
       "id": 3011,
@@ -656,8 +708,8 @@
       "quantity": 1,
       "status": "approved",
       "totalAmount": 1400,
-      "createdAt": "2026-04-24T02:53:45.192Z",
-      "updatedAt": "2026-04-26T14:53:45.192Z"
+      "createdAt": "2026-12-16T13:42:16.380Z",
+      "updatedAt": "2026-12-19T01:42:16.380Z"
     },
     {
       "id": 3012,
@@ -666,11 +718,132 @@
       "quantity": 2,
       "status": "placed",
       "totalAmount": 90,
-      "createdAt": "2026-04-27T02:08:45.192Z",
-      "updatedAt": "2026-04-27T02:08:45.192Z"
+      "createdAt": "2026-12-19T12:57:16.380Z",
+      "updatedAt": "2026-12-19T12:57:16.380Z"
     }
   ],
-  "auditLog": [],
-  "events": [],
+  "auditLog": [
+    {
+      "id": 6,
+      "entityType": "order",
+      "entityId": 3014,
+      "action": "created",
+      "details": "Order 3014 created",
+      "createdAt": "2026-12-19T13:43:10.108Z"
+    },
+    {
+      "id": 5,
+      "entityType": "order",
+      "entityId": 3013,
+      "action": "created",
+      "details": "Order 3013 created",
+      "createdAt": "2026-12-19T13:43:08.697Z"
+    },
+    {
+      "id": 4,
+      "entityType": "pet",
+      "entityId": 95959,
+      "action": "created",
+      "details": "Pet Teddy 816 created",
+      "createdAt": "2026-12-19T13:42:21.041Z"
+    },
+    {
+      "id": 3,
+      "entityType": "pet",
+      "entityId": 95476,
+      "action": "updated",
+      "details": "Pet 95476 updated",
+      "createdAt": "2026-12-19T13:42:20.399Z"
+    },
+    {
+      "id": 2,
+      "entityType": "pet",
+      "entityId": 95476,
+      "action": "created",
+      "details": "Pet Nala 96 created",
+      "createdAt": "2026-12-19T13:42:20.176Z"
+    },
+    {
+      "id": 1,
+      "entityType": "pet",
+      "entityId": 90605,
+      "action": "created",
+      "details": "Pet Cooper 280 created",
+      "createdAt": "2026-12-19T13:42:19.577Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 6,
+      "type": "order.created",
+      "entityType": "order",
+      "entityId": 3014,
+      "payload": {
+        "petId": 1010,
+        "userId": 2002,
+        "status": "placed"
+      },
+      "createdAt": "2026-12-19T13:43:10.108Z"
+    },
+    {
+      "id": 5,
+      "type": "order.created",
+      "entityType": "order",
+      "entityId": 3013,
+      "payload": {
+        "petId": 1010,
+        "userId": 2002,
+        "status": "placed"
+      },
+      "createdAt": "2026-12-19T13:43:08.697Z"
+    },
+    {
+      "id": 4,
+      "type": "pet.created",
+      "entityType": "pet",
+      "entityId": 95959,
+      "payload": {
+        "petName": "Teddy 816",
+        "category": "Dogs",
+        "status": "available"
+      },
+      "createdAt": "2026-12-19T13:42:21.041Z"
+    },
+    {
+      "id": 3,
+      "type": "pet.updated",
+      "entityType": "pet",
+      "entityId": 95476,
+      "payload": {
+        "petName": "Nala 96 Updated",
+        "status": "sold"
+      },
+      "createdAt": "2026-12-19T13:42:20.399Z"
+    },
+    {
+      "id": 2,
+      "type": "pet.created",
+      "entityType": "pet",
+      "entityId": 95476,
+      "payload": {
+        "petName": "Nala 96",
+        "category": "Cats",
+        "status": "available"
+      },
+      "createdAt": "2026-12-19T13:42:20.176Z"
+    },
+    {
+      "id": 1,
+      "type": "pet.created",
+      "entityType": "pet",
+      "entityId": 90605,
+      "payload": {
+        "petName": "Cooper 280",
+        "category": "Dogs",
+        "status": "available"
+      },
+      "createdAt": "2026-12-19T13:42:19.577Z"
+    }
+  ],
   "sessions": []
 }
