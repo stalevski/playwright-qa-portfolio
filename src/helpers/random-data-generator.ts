@@ -48,17 +48,8 @@ export class RandomDataGenerator {
     'Calm personality and good with other pets',
     'Comes with starter kit and feeding schedule',
   ];
-  private static readonly firstNames = ['Lydia', 'Aela', 'Serana', 'Mjoll', 'Brelyna', 'Ysolda', 'Ralof', 'Ulfric'];
-  private static readonly lastNames = [
-    'Whiterun',
-    'Huntress',
-    'Volkihar',
-    'Lioness',
-    'Maryon',
-    'Battleborn',
-    'Stormcloak',
-    'Blackbriar',
-  ];
+  private static readonly firstNames = ['Avery', 'Rowan', 'Mira', 'Quinn', 'Sage', 'Emery', 'Wren', 'Noel'];
+  private static readonly lastNames = ['Hale', 'Sterling', 'Vance', 'Mercer', 'Thorne', 'Lowe', 'Fairfax', 'Quill'];
   private static readonly streetNames = [
     'Oak Street',
     'Maple Avenue',

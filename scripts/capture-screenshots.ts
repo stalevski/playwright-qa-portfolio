@@ -121,8 +121,8 @@ const captureStorefront = async (browser: Browser): Promise<void> => {
 
   // proceed through checkout to capture the confirmation
   await page.locator('[data-test="checkout"]').click();
-  await page.locator('[data-test="firstName"]').fill('Ciri');
-  await page.locator('[data-test="lastName"]').fill('Rivia');
+  await page.locator('[data-test="firstName"]').fill('Avery');
+  await page.locator('[data-test="lastName"]').fill('Hale');
   await page.locator('[data-test="postalCode"]').fill('1000');
   await page.locator('[data-test="continue"]').click();
 
