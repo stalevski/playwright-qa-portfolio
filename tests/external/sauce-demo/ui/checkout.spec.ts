@@ -17,7 +17,7 @@ test.describe('Sauce Demo - Checkout', () => {
       await sauceDemoInventoryPage.openCart();
       await sauceDemoCartPage.assertContainsItems([sauceDemoProducts.backpack]);
       await sauceDemoCartPage.checkout();
-      await sauceDemoCheckoutInformationPage.fillInformation('Geralt', 'Rivia', '1000');
+      await sauceDemoCheckoutInformationPage.fillInformation('Avery', 'Hale', '1000');
       await sauceDemoCheckoutInformationPage.continue();
       await sauceDemoCheckoutOverviewPage.assertLoaded();
       const itemTotal = await sauceDemoCheckoutOverviewPage.getItemTotal();
@@ -43,7 +43,7 @@ test.describe('Sauce Demo - Checkout', () => {
     await sauceDemoInventoryPage.openCart();
     await sauceDemoCartPage.assertContainsItems([sauceDemoProducts.backpack, sauceDemoProducts.bikeLight]);
     await sauceDemoCartPage.checkout();
-    await sauceDemoCheckoutInformationPage.fillInformation('Geralt', 'Rivia', '1000');
+    await sauceDemoCheckoutInformationPage.fillInformation('Avery', 'Hale', '1000');
     await sauceDemoCheckoutInformationPage.continue();
     await sauceDemoCheckoutOverviewPage.assertLoaded();
     const lineTotals = await sauceDemoCheckoutOverviewPage.getItemPrices();
@@ -58,8 +58,8 @@ test.describe('Sauce Demo - Checkout', () => {
 
   for (const scenario of [
     { firstName: '', lastName: '', postalCode: '', error: 'First Name is required' },
-    { firstName: 'Geralt', lastName: '', postalCode: '', error: 'Last Name is required' },
-    { firstName: 'Geralt', lastName: 'Rivia', postalCode: '', error: 'Postal Code is required' },
+    { firstName: 'Avery', lastName: '', postalCode: '', error: 'Last Name is required' },
+    { firstName: 'Avery', lastName: 'Hale', postalCode: '', error: 'Postal Code is required' },
   ]) {
     test(`checkout information requires ${scenario.error.replace(' is required', '')}`, async ({
       sauceDemoInventoryPage,
@@ -103,7 +103,7 @@ test.describe('Sauce Demo - Checkout', () => {
     await sauceDemoInventoryPage.addItemToCart(sauceDemoProducts.backpack);
     await sauceDemoInventoryPage.openCart();
     await sauceDemoCartPage.checkout();
-    await sauceDemoCheckoutInformationPage.fillInformation('Geralt', 'Rivia', '1000');
+    await sauceDemoCheckoutInformationPage.fillInformation('Avery', 'Hale', '1000');
     await sauceDemoCheckoutInformationPage.continue();
     await sauceDemoCheckoutOverviewPage.assertLoaded();
     await sauceDemoCheckoutOverviewPage.cancel();

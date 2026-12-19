@@ -1,28 +1,28 @@
 {
   "inventoryReplica": [
     {
-      "petId": 95959,
-      "name": "Teddy 816",
+      "petId": 98506,
+      "name": "Leo 462",
       "category": "Dogs",
       "availabilityStatus": "available",
-      "price": 1306.78,
-      "syncedAt": "2026-12-19T13:42:21.041Z"
+      "price": 630.51,
+      "syncedAt": "2026-12-19T14:44:57.689Z"
     },
     {
-      "petId": 95476,
-      "name": "Nala 96 Updated",
+      "petId": 93849,
+      "name": "Charlie 102",
+      "category": "Dogs",
+      "availabilityStatus": "available",
+      "price": 1708.89,
+      "syncedAt": "2026-12-19T14:44:56.509Z"
+    },
+    {
+      "petId": 92646,
+      "name": "Bella 355 Updated",
       "category": "Cats",
       "availabilityStatus": "sold",
-      "price": 1880.17,
-      "syncedAt": "2026-12-19T13:42:20.399Z"
-    },
-    {
-      "petId": 90605,
-      "name": "Cooper 280",
-      "category": "Dogs",
-      "availabilityStatus": "available",
-      "price": 1320.83,
-      "syncedAt": "2026-12-19T13:42:19.577Z"
+      "price": 246.67,
+      "syncedAt": "2026-12-19T14:44:57.142Z"
     },
     {
       "petId": 1018,
@@ -30,7 +30,7 @@
       "category": "Hamsters",
       "availabilityStatus": "sold",
       "price": 50,
-      "syncedAt": "2026-12-16T13:42:16.380Z"
+      "syncedAt": "2026-12-16T14:44:54.810Z"
     },
     {
       "petId": 1017,
@@ -38,7 +38,7 @@
       "category": "Small Mammals",
       "availabilityStatus": "available",
       "price": 120,
-      "syncedAt": "2026-12-14T13:42:16.380Z"
+      "syncedAt": "2026-12-14T14:44:54.810Z"
     },
     {
       "petId": 1016,
@@ -46,7 +46,7 @@
       "category": "Small Mammals",
       "availabilityStatus": "available",
       "price": 150,
-      "syncedAt": "2026-12-10T13:42:16.380Z"
+      "syncedAt": "2026-12-10T14:44:54.810Z"
     },
     {
       "petId": 1015,
@@ -54,7 +54,7 @@
       "category": "Reptiles",
       "availabilityStatus": "pending",
       "price": 180,
-      "syncedAt": "2026-12-18T13:42:16.380Z"
+      "syncedAt": "2026-12-18T14:44:54.810Z"
     },
     {
       "petId": 1014,
@@ -62,7 +62,7 @@
       "category": "Reptiles",
       "availabilityStatus": "available",
       "price": 400,
-      "syncedAt": "2026-11-29T13:42:16.380Z"
+      "syncedAt": "2026-11-29T14:44:54.810Z"
     },
     {
       "petId": 1013,
@@ -70,7 +70,7 @@
       "category": "Fish",
       "availabilityStatus": "available",
       "price": 35,
-      "syncedAt": "2026-12-16T13:42:16.380Z"
+      "syncedAt": "2026-12-16T14:44:54.810Z"
     },
     {
       "petId": 1012,
@@ -78,7 +78,7 @@
       "category": "Fish",
       "availabilityStatus": "available",
       "price": 45,
-      "syncedAt": "2026-12-15T13:42:16.380Z"
+      "syncedAt": "2026-12-15T14:44:54.810Z"
     },
     {
       "petId": 1011,
@@ -86,7 +86,7 @@
       "category": "Birds",
       "availabilityStatus": "available",
       "price": 250,
-      "syncedAt": "2026-12-13T13:42:16.380Z"
+      "syncedAt": "2026-12-13T14:44:54.810Z"
     },
     {
       "petId": 1010,
@@ -94,7 +94,7 @@
       "category": "Birds",
       "availabilityStatus": "available",
       "price": 2200,
-      "syncedAt": "2026-12-07T13:42:16.380Z"
+      "syncedAt": "2026-12-07T14:44:54.810Z"
     },
     {
       "petId": 1009,
@@ -102,7 +102,7 @@
       "category": "Cats",
       "availabilityStatus": "sold",
       "price": 1300,
-      "syncedAt": "2026-12-14T13:42:16.380Z"
+      "syncedAt": "2026-12-14T14:44:54.810Z"
     },
     {
       "petId": 1008,
@@ -110,7 +110,7 @@
       "category": "Cats",
       "availabilityStatus": "available",
       "price": 850,
-      "syncedAt": "2026-12-12T13:42:16.380Z"
+      "syncedAt": "2026-12-12T14:44:54.810Z"
     },
     {
       "petId": 1007,
@@ -118,7 +118,7 @@
       "category": "Cats",
       "availabilityStatus": "available",
       "price": 1400,
-      "syncedAt": "2026-12-01T13:42:16.380Z"
+      "syncedAt": "2026-12-01T14:44:54.810Z"
     },
     {
       "petId": 1006,
@@ -126,7 +126,7 @@
       "category": "Dogs",
       "availabilityStatus": "pending",
       "price": 1100,
-      "syncedAt": "2026-12-17T13:42:16.380Z"
+      "syncedAt": "2026-12-17T14:44:54.810Z"
     },
     {
       "petId": 1005,
@@ -134,7 +134,7 @@
       "category": "Dogs",
       "availabilityStatus": "available",
       "price": 1500,
-      "syncedAt": "2026-12-05T13:42:16.380Z"
+      "syncedAt": "2026-12-05T14:44:54.810Z"
     },
     {
       "petId": 1004,
@@ -142,7 +142,7 @@
       "category": "Dogs",
       "availabilityStatus": "available",
       "price": 2800,
-      "syncedAt": "2026-11-28T13:42:16.380Z"
+      "syncedAt": "2026-11-28T14:44:54.810Z"
     },
     {
       "petId": 1003,
@@ -150,7 +150,7 @@
       "category": "Birds",
       "availabilityStatus": "sold",
       "price": 300,
-      "syncedAt": "2026-12-11T13:42:16.380Z"
+      "syncedAt": "2026-12-11T14:44:54.810Z"
     },
     {
       "petId": 1002,
@@ -158,7 +158,7 @@
       "category": "Cats",
       "availabilityStatus": "pending",
       "price": 900,
-      "syncedAt": "2026-11-24T13:42:16.380Z"
+      "syncedAt": "2026-11-24T14:44:54.810Z"
     },
     {
       "petId": 1001,
@@ -166,65 +166,65 @@
       "category": "Dogs",
       "availabilityStatus": "available",
       "price": 1200,
-      "syncedAt": "2026-11-21T13:42:16.380Z"
+      "syncedAt": "2026-11-21T14:44:54.810Z"
     }
   ],
   "crmCustomers": [
     {
       "userId": 2008,
-      "username": "ysolda.whiterun",
-      "email": "ysolda.whiterun@localpetstore.test",
+      "username": "tomas.berg",
+      "email": "tomas.berg@localpetstore.test",
       "role": "staff",
-      "syncedAt": "2026-11-09T13:42:16.380Z"
+      "syncedAt": "2026-11-09T14:44:54.810Z"
     },
     {
       "userId": 2007,
-      "username": "brelyna.maryon",
-      "email": "brelyna.maryon@localpetstore.test",
+      "username": "priya.raman",
+      "email": "priya.raman@localpetstore.test",
       "role": "staff",
-      "syncedAt": "2026-10-30T13:42:16.380Z"
+      "syncedAt": "2026-10-30T14:44:54.810Z"
     },
     {
       "userId": 2006,
-      "username": "mjoll.lioness",
-      "email": "mjoll.lioness@localpetstore.test",
+      "username": "dario.voss",
+      "email": "dario.voss@localpetstore.test",
       "role": "customer",
-      "syncedAt": "2026-12-11T13:42:16.380Z"
+      "syncedAt": "2026-12-11T14:44:54.810Z"
     },
     {
       "userId": 2005,
-      "username": "serana.volkihar",
-      "email": "serana.volkihar@localpetstore.test",
+      "username": "ines.calloway",
+      "email": "ines.calloway@localpetstore.test",
       "role": "customer",
-      "syncedAt": "2026-12-05T13:42:16.380Z"
+      "syncedAt": "2026-12-05T14:44:54.810Z"
     },
     {
       "userId": 2004,
-      "username": "aela.huntress",
-      "email": "aela.huntress@localpetstore.test",
+      "username": "theo.brandt",
+      "email": "theo.brandt@localpetstore.test",
       "role": "customer",
-      "syncedAt": "2026-11-27T13:42:16.380Z"
+      "syncedAt": "2026-11-27T14:44:54.810Z"
     },
     {
       "userId": 2003,
-      "username": "lydia.whiterun",
-      "email": "lydia.whiterun@localpetstore.test",
+      "username": "mara.jensen",
+      "email": "mara.jensen@localpetstore.test",
       "role": "customer",
-      "syncedAt": "2026-11-19T13:42:16.380Z"
+      "syncedAt": "2026-11-19T14:44:54.810Z"
     },
     {
       "userId": 2002,
       "username": "buyer01",
       "email": "buyer01@localpetstore.test",
       "role": "customer",
-      "syncedAt": "2026-11-04T13:42:16.380Z"
+      "syncedAt": "2026-11-04T14:44:54.810Z"
     },
     {
       "userId": 2001,
       "username": "admin",
       "email": "admin@localpetstore.test",
       "role": "admin",
-      "syncedAt": "2026-10-20T13:42:16.380Z"
+      "syncedAt": "2026-10-20T14:44:54.810Z"
     }
   ],
   "hrEmployees": [
@@ -235,7 +235,7 @@
       "department": "Retail",
       "title": "Sales Associate",
       "status": "active",
-      "syncedAt": "2026-08-21T13:42:16.380Z"
+      "syncedAt": "2026-08-21T14:44:54.810Z"
     },
     {
       "employeeId": 4002,
@@ -244,7 +244,7 @@
       "department": "Veterinary",
       "title": "Veterinarian",
       "status": "active",
-      "syncedAt": "2026-06-22T13:42:16.380Z"
+      "syncedAt": "2026-06-22T14:44:54.810Z"
     },
     {
       "employeeId": 4001,
@@ -253,7 +253,7 @@
       "department": "Operations",
       "title": "Store Administrator",
       "status": "active",
-      "syncedAt": "2025-12-19T13:42:16.380Z"
+      "syncedAt": "2025-12-19T14:44:54.810Z"
     }
   ],
   "customerProfiles": [
@@ -265,7 +265,7 @@
       "loyaltyTier": "silver",
       "lifetimeValue": 0,
       "status": "prospect",
-      "syncedAt": "2026-12-11T13:42:16.380Z"
+      "syncedAt": "2026-12-11T14:44:54.810Z"
     },
     {
       "customerId": 5004,
@@ -275,7 +275,7 @@
       "loyaltyTier": "platinum",
       "lifetimeValue": 8200,
       "status": "active",
-      "syncedAt": "2026-12-05T13:42:16.380Z"
+      "syncedAt": "2026-12-05T14:44:54.810Z"
     },
     {
       "customerId": 5003,
@@ -285,7 +285,7 @@
       "loyaltyTier": "bronze",
       "lifetimeValue": 50,
       "status": "active",
-      "syncedAt": "2026-11-27T13:42:16.380Z"
+      "syncedAt": "2026-11-27T14:44:54.810Z"
     },
     {
       "customerId": 5002,
@@ -295,7 +295,7 @@
       "loyaltyTier": "gold",
       "lifetimeValue": 3500,
       "status": "active",
-      "syncedAt": "2026-11-19T13:42:16.380Z"
+      "syncedAt": "2026-11-19T14:44:54.810Z"
     },
     {
       "customerId": 5001,
@@ -305,7 +305,7 @@
       "loyaltyTier": "silver",
       "lifetimeValue": 900,
       "status": "active",
-      "syncedAt": "2026-11-04T13:42:16.380Z"
+      "syncedAt": "2026-11-04T14:44:54.810Z"
     }
   ],
   "billingOrders": [
@@ -315,7 +315,7 @@
       "petId": 1010,
       "amount": 2200,
       "orderStatus": "placed",
-      "syncedAt": "2026-12-19T13:43:10.108Z"
+      "syncedAt": "2026-12-19T14:45:41.671Z"
     },
     {
       "orderId": 3013,
@@ -323,7 +323,7 @@
       "petId": 1010,
       "amount": 2200,
       "orderStatus": "placed",
-      "syncedAt": "2026-12-19T13:43:08.697Z"
+      "syncedAt": "2026-12-19T14:45:40.421Z"
     },
     {
       "orderId": 3012,
@@ -331,7 +331,7 @@
       "petId": 1012,
       "amount": 90,
       "orderStatus": "placed",
-      "syncedAt": "2026-12-19T12:57:16.380Z"
+      "syncedAt": "2026-12-19T13:59:54.810Z"
     },
     {
       "orderId": 3011,
@@ -339,7 +339,7 @@
       "petId": 1007,
       "amount": 1400,
       "orderStatus": "approved",
-      "syncedAt": "2026-12-19T01:42:16.380Z"
+      "syncedAt": "2026-12-19T02:44:54.810Z"
     },
     {
       "orderId": 3010,
@@ -347,7 +347,7 @@
       "petId": 1011,
       "amount": 250,
       "orderStatus": "placed",
-      "syncedAt": "2026-12-19T07:42:16.380Z"
+      "syncedAt": "2026-12-19T08:44:54.810Z"
     },
     {
       "orderId": 3009,
@@ -355,7 +355,7 @@
       "petId": 1014,
       "amount": 400,
       "orderStatus": "cancelled",
-      "syncedAt": "2026-12-15T13:42:16.380Z"
+      "syncedAt": "2026-12-15T14:44:54.810Z"
     },
     {
       "orderId": 3008,
@@ -363,7 +363,7 @@
       "petId": 1010,
       "amount": 2200,
       "orderStatus": "approved",
-      "syncedAt": "2026-12-18T17:42:16.380Z"
+      "syncedAt": "2026-12-18T18:44:54.810Z"
     },
     {
       "orderId": 3007,
@@ -371,7 +371,7 @@
       "petId": 1004,
       "amount": 2800,
       "orderStatus": "placed",
-      "syncedAt": "2026-12-18T19:42:16.380Z"
+      "syncedAt": "2026-12-18T20:44:54.810Z"
     },
     {
       "orderId": 3006,
@@ -379,7 +379,7 @@
       "petId": 1015,
       "amount": 180,
       "orderStatus": "placed",
-      "syncedAt": "2026-12-18T13:42:16.380Z"
+      "syncedAt": "2026-12-18T14:44:54.810Z"
     },
     {
       "orderId": 3005,
@@ -387,7 +387,7 @@
       "petId": 1006,
       "amount": 1100,
       "orderStatus": "approved",
-      "syncedAt": "2026-12-17T13:42:16.380Z"
+      "syncedAt": "2026-12-17T14:44:54.810Z"
     },
     {
       "orderId": 3004,
@@ -395,7 +395,7 @@
       "petId": 1018,
       "amount": 50,
       "orderStatus": "completed",
-      "syncedAt": "2026-12-16T13:42:16.380Z"
+      "syncedAt": "2026-12-16T14:44:54.810Z"
     },
     {
       "orderId": 3003,
@@ -403,7 +403,7 @@
       "petId": 1009,
       "amount": 1300,
       "orderStatus": "completed",
-      "syncedAt": "2026-12-14T13:42:16.380Z"
+      "syncedAt": "2026-12-14T14:44:54.810Z"
     },
     {
       "orderId": 3002,
@@ -411,7 +411,7 @@
       "petId": 1003,
       "amount": 300,
       "orderStatus": "completed",
-      "syncedAt": "2026-12-11T13:42:16.380Z"
+      "syncedAt": "2026-12-11T14:44:54.810Z"
     },
     {
       "orderId": 3001,
@@ -419,7 +419,7 @@
       "petId": 1002,
       "amount": 900,
       "orderStatus": "placed",
-      "syncedAt": "2026-12-17T13:42:16.380Z"
+      "syncedAt": "2026-12-17T14:44:54.810Z"
     }
   ],
   "analyticsEvents": [
@@ -428,42 +428,42 @@
       "eventType": "order.created",
       "entityType": "order",
       "entityId": 3014,
-      "createdAt": "2026-12-19T13:43:10.108Z"
+      "createdAt": "2026-12-19T14:45:41.671Z"
     },
     {
       "eventId": 5,
       "eventType": "order.created",
       "entityType": "order",
       "entityId": 3013,
-      "createdAt": "2026-12-19T13:43:08.697Z"
+      "createdAt": "2026-12-19T14:45:40.421Z"
     },
     {
       "eventId": 4,
       "eventType": "pet.created",
       "entityType": "pet",
-      "entityId": 95959,
-      "createdAt": "2026-12-19T13:42:21.041Z"
+      "entityId": 98506,
+      "createdAt": "2026-12-19T14:44:57.689Z"
     },
     {
       "eventId": 3,
       "eventType": "pet.updated",
       "entityType": "pet",
-      "entityId": 95476,
-      "createdAt": "2026-12-19T13:42:20.399Z"
+      "entityId": 92646,
+      "createdAt": "2026-12-19T14:44:57.142Z"
     },
     {
       "eventId": 2,
       "eventType": "pet.created",
       "entityType": "pet",
-      "entityId": 95476,
-      "createdAt": "2026-12-19T13:42:20.176Z"
+      "entityId": 92646,
+      "createdAt": "2026-12-19T14:44:56.972Z"
     },
     {
       "eventId": 1,
       "eventType": "pet.created",
       "entityType": "pet",
-      "entityId": 90605,
-      "createdAt": "2026-12-19T13:42:19.577Z"
+      "entityId": 93849,
+      "createdAt": "2026-12-19T14:44:56.509Z"
     }
   ]
 }
