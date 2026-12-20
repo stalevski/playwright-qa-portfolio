@@ -185,3 +185,8 @@ assertion. Fix the test, never the gate.
 
 External targets are **not** in `verify` and no longer run on pull requests —
 they run on the weekly schedule and on manual dispatch.
+
+## Commit messages
+
+- Never add a `Co-authored-by: Copilot` (or any AI co-author) trailer to a commit message -
+  owner rule (2026-12-20). A global `commit-msg` hook rejects it.
